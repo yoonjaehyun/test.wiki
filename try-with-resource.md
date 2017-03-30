@@ -24,7 +24,7 @@
 			}
 		}
 	}
---
+
 	public static void writeZipFile(List<String> combinedList) {
 		try (
 				FileOutputStream file = new FileOutputStream(targetFileName);
