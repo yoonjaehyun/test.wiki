@@ -1,5 +1,4 @@
-Before:
-	`public static void writeZipFile(List<String> combinedList) {
+	public static void writeZipFile(List<String> combinedList) {
 		FileOutputStream file = null;
 		Writer writer = null;
 		GZIPOutputStream gzipOutputStream = null;
@@ -24,9 +23,9 @@ Before:
 				}
 			}
 		}
-	}`
-After:
-	`public static void writeZipFile(List<String> combinedList) {
+	}
+--
+	public static void writeZipFile(List<String> combinedList) {
 		try (
 				FileOutputStream file = new FileOutputStream(targetFileName);
 				GZIPOutputStream gzipOutputStream = new GZIPOutputStream(file);
@@ -39,4 +38,4 @@ After:
 			System.err.println("Error writing the file : ");
 			e.printStackTrace();
 		}
-	}`
+	}
