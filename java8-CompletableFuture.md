@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/44425641/make-api-multiple-times-with-asyncresttemplate-and-wait-for-all-to-complete
